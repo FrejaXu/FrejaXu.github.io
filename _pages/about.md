@@ -35,10 +35,10 @@ As a researcher, I consider myself self-motivated and enthusiastic, always seeki
 News
 ======
 # 📌 Featured News
-
 - Sep 2024, Excited to start my own project at [CogTlab](https://cogtlab.stanford.edu/) led by Prof. Feng Vankee Lin at Stanford University, supported by Säätiöiden Post Doc -pooli from the Finnish Cultural Foundation
   
 **Stay tuned!😀**
+- November 2026, 🧠 Happy to share that our new paper on how perceptual redundancy shapes neural activity in visual working memory is now published in Neuropsychologia! 👉 Read the [paper] (https://www.sciencedirect.com/science/article/pii/S0028393226002447?via%3Dihub) 
 - September 2026, ⛩️ Happy to give a talk at the Joint [ESCoP-CoPM Meeting 2026](https://www.escop-copm-2026.com/) in beautiful Hangzhou, China, and share some of our recent work. 👉 Check out the code and related materials on [OSF](https://osf.io/tu7w3/).
 - July 2026, 🐑 Had the pleasure of giving an invited talk at the Annual Working Memory Discussion Meeting in Skipton, North Yorkshire, United Kingdom.
 - May 2026, 🪧 Presenting our recent EEG decoding work at the Vision Sciences Society Annual Meeting in 🏖️ St. Pete Beach, Florida. 👉 [Check the poster](/assets/posters/VSS_26_XU_260511.pdf).
